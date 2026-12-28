@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="بورتفوليو عبد الرحمن زكي لتصميمات السوشيال ميديا لمنصات الكورسات والمدربين: أغلفة كورسات، إعلانات دفعات، عدّادات إطلاق وعروض موسمية" />
+<link rel="icon" href="data:," />
+<title>عبد الرحمن زكي — تصميمات سوشيال ميديا للكورسات والمنصات التعليمية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Rubik:wght@500;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#faf6ef; --ink:#171210; --muted:#5f564e; --card:#fffdf9; --line:#e8ddcf;
+    --red:#c8102e; --red-dark:#9c0b23; --black:#121010; --off:#faf6ef; --gold:#f2b705;
+    --shadow:0 18px 40px rgba(23,18,16,.14);
+    --shadow-lift:0 28px 56px rgba(23,18,16,.22);
+    --ease:cubic-bezier(.22,.8,.28,1);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#141111; --ink:#f6f0e7; --muted:#bcae9f; --card:#1e1a18; --line:#342c28;
+      --shadow:0 18px 40px rgba(0,0,0,.45); --shadow-lift:0 28px 56px rgba(0,0,0,.6); }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"IBM Plex Sans Arabic","Rubik",system-ui,sans-serif;
+    font-size:17px; line-height:1.75;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Rubik","IBM Plex Sans Arabic",sans-serif;line-height:1.3;margin:0}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  .stripes{height:14px;background:repeating-linear-gradient(-45deg,var(--red) 0 22px,var(--black) 22px 44px)}
+
+  .js-reveal .reveal{opacity:0;transform:translateY(26px);
+    transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  .js-reveal .reveal.in{opacity:1;transform:none}
+  .js-reveal .bento .cell{opacity:0;transform:translateY(22px) scale(.985);
+    transition:opacity .65s var(--ease),transform .65s var(--ease),box-shadow .35s ease}
+  .js-reveal .in .cell{opacity:1;transform:none}
+  .js-reveal .in .cell:nth-child(2){transition-delay:.07s}
+  .js-reveal .in .cell:nth-child(3){transition-delay:.14s}
+  .js-reveal .in .cell:nth-child(4){transition-delay:.21s}
+  .js-reveal .in .cell:nth-child(5){transition-delay:.28s}
+  .js-reveal .in .cell:nth-child(6){transition-delay:.35s}
+  .js-reveal .in .cell:nth-child(7){transition-delay:.42s}
+  .js-reveal .in .cell:nth-child(8){transition-delay:.49s}
+
+  /* ---------- hero ---------- */
+  .hero{background:var(--black);color:var(--off);overflow:hidden;position:relative}
+  .hero::before{content:"";position:absolute;inset:auto -120px -220px auto;width:520px;height:520px;border-radius:50%;
+    background:radial-gradient(circle,rgba(200,16,46,.34),transparent 65%);pointer-events:none}
+  .hero-inner{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:64px;align-items:center;
+    padding:72px 0 84px}
+  .hero .name{font-size:19px;font-weight:600;color:#ffb3c0;margin:0 0 10px}
+  .hero h1{font-size:clamp(33px,3.9vw,49px);font-weight:900;text-wrap:balance}
+  .hero h1 .hl{color:#ff3355}
+  .hero .lead{color:#e8ded2;font-size:19px;margin:20px 0 0;max-width:33em}
+  .stats{display:flex;flex-wrap:wrap;gap:14px 36px;margin:30px 0 0;padding:22px 0 0;border-top:1px solid #38302c}
+  .stat b{display:block;font-family:"Rubik",sans-serif;font-size:30px;font-weight:800;color:#fff;line-height:1.2}
+  .stat>span{color:#c9bcab;font-size:15px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:999px;
+    font-weight:700;font-size:17px;text-decoration:none;border:2px solid transparent;
+    transition:transform .25s var(--ease),background .25s ease,border-color .25s ease,box-shadow .25s ease}
+  .btn:hover{transform:translateY(-3px)}
+  .btn:active{transform:translateY(-1px) scale(.99)}
+  .btn-ghost{border-color:#5a4f47;color:var(--off);background:transparent}
+  .btn-ghost:hover{border-color:var(--off)}
+  .btn-whatsapp{background:#25d366;color:#07351a;gap:11px;font-size:18px;padding:14px 34px}
+  .btn-whatsapp:hover{background:#1eb85a;box-shadow:0 14px 28px rgba(0,0,0,.28)}
+  .btn-whatsapp svg{width:24px;height:24px;flex:none}
+  .wa-under{margin:14px 0 0;color:#c9bcab;font-size:16px}
+  .wa-num{direction:ltr;unicode-bidi:embed;font-family:"Rubik",sans-serif;font-weight:700}
+
+  .hero-stage{margin:0;--rx:0deg;--ry:0deg;--mx:50%;--my:50%}
+  .stage{position:relative;aspect-ratio:5/4.15;max-height:510px;transform-style:preserve-3d;
+    transform:perspective(1200px) rotateX(var(--rx)) rotateY(var(--ry));
+    transition:transform .18s ease-out;will-change:transform}
+  .stage.returning{transition-duration:.7s;transition-timing-function:var(--ease)}
+  .stage::before{content:"";position:absolute;inset:8% 3% 5% 9%;border-radius:26px;
+    background-image:radial-gradient(rgba(250,246,239,.28) 1.6px,transparent 1.7px);
+    background-size:22px 22px;border:1px solid rgba(250,246,239,.14);transform:translateZ(-36px)}
+  .stage::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;
+    inset-inline-end:-18px;top:-26px;border:2px dashed rgba(255,51,85,.55);pointer-events:none;
+    transform:translateZ(-18px)}
+  .hcard{position:absolute;padding:0;border:0;background:none;cursor:zoom-in;border-radius:20px;
+    transform:rotate(var(--r,0deg)) translateZ(var(--z,40px));
+    transition:transform .5s var(--ease);will-change:transform}
+  .hcard .frame{display:block;border-radius:20px;overflow:hidden;background:var(--off);padding:7px;
+    box-shadow:0 24px 48px rgba(0,0,0,.5);transition:box-shadow .35s ease}
+  .hcard img{width:100%;height:100%;object-fit:cover;border-radius:14px;
+    transition:transform .6s var(--ease)}
+  .hcard:hover,.hcard:focus-visible{z-index:6;--r:0deg;--z:140px}
+  .hcard:hover .frame,.hcard:focus-visible .frame{box-shadow:0 34px 64px rgba(0,0,0,.62)}
+  .hcard:hover img{transform:scale(1.045)}
+  .hcard:focus-visible{outline:3px solid #ff3355;outline-offset:4px}
+  .hcard-main{inset-inline-start:0;top:0;width:82%;height:58%;--r:-2deg;--z:34px;z-index:2}
+  .hcard-main img{object-position:50% 42%}
+  .hcard-dsx{inset-inline-start:4%;bottom:0;width:46%;height:56%;--r:2.5deg;--z:68px;z-index:3}
+  .hcard-wf{inset-inline-end:0;bottom:2%;width:38%;height:62%;--r:3.5deg;--z:98px;z-index:4}
+  .hcard-wf img{object-position:50% 30%}
+  .sticker{position:absolute;z-index:5;display:inline-flex;align-items:center;gap:7px;
+    font-weight:800;font-size:14.5px;line-height:1.3;padding:8px 15px;border-radius:999px;
+    box-shadow:0 14px 30px rgba(0,0,0,.42);white-space:nowrap;
+    transform:rotate(var(--r,0deg)) translateZ(122px)}
+  .sticker-red{background:var(--red);color:#fff;inset-inline-end:2%;top:52%;--r:-4deg}
+  .sticker-off{background:var(--off);color:var(--black);inset-inline-start:0;top:56%;--r:3deg}
+  .stage .glare{position:absolute;inset:0;border-radius:26px;pointer-events:none;z-index:7;
+    transform:translateZ(160px);opacity:0;transition:opacity .35s ease;
+    background:radial-gradient(430px circle at var(--mx) var(--my),rgba(255,255,255,.15),transparent 62%)}
+  .stage:hover .glare,.stage:focus-within .glare{opacity:1}
+  .hero figcaption{color:#a99a89;font-size:14.5px;margin-top:18px;text-align:center}
+
+  /* ---------- sections ---------- */
+  section{padding:84px 0}
+  .sec-head{max-width:46em;margin-bottom:44px}
+  .sec-head .tag{display:inline-block;font-weight:800;font-size:14.5px;color:var(--red);
+    border:2px solid var(--red);border-radius:999px;padding:3px 16px;margin-bottom:16px}
+  .sec-head h2{font-size:clamp(27px,3.2vw,40px);font-weight:900;text-wrap:balance}
+  .sec-head p{color:var(--muted);font-size:18px;margin:14px 0 0}
+  .client-line{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-top:20px;
+    font-weight:700;font-size:15.5px}
+  .client-line .dot{width:9px;height:9px;border-radius:50%;background:var(--red);flex:none}
+
+  .pains{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--ink)}
+  .pain{padding:30px 26px 8px;border-inline-start:1px solid var(--line)}
+  .pain:first-child{border-inline-start:0;padding-inline-start:0}
+  .pain b.num{font-family:"Rubik",sans-serif;font-size:44px;font-weight:900;color:var(--red);line-height:1}
+  .pain h3{font-size:21px;font-weight:800;margin:14px 0 8px}
+  .pain p{color:var(--muted);margin:0}
+
+  /* bento */
+  .bento{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+  .cell{position:relative;border-radius:20px;overflow:hidden;background:var(--card);
+    box-shadow:var(--shadow);border:1px solid var(--line)}
+  .cell button.zoom{all:unset;display:block;width:100%;height:100%;cursor:zoom-in}
+  .cell button.zoom:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
+  .cell img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+  .cell:hover{box-shadow:var(--shadow-lift)}
+  .cell:hover img{transform:scale(1.04)}
+  .cell .cap{position:absolute;inset-inline:0;bottom:0;padding:34px 18px 13px;color:#fff;
+    font-weight:700;font-size:15.5px;line-height:1.5;pointer-events:none;
+    background:linear-gradient(transparent,rgba(10,6,6,.78))}
+  .cell .cap small{display:block;font-weight:500;color:#e8ded2;font-size:13.5px}
+  .span7{grid-column:span 7}.span5{grid-column:span 5}
+  .span4{grid-column:span 4}.span8{grid-column:span 8}
+  .span6{grid-column:span 6}.span3{grid-column:span 3}
+  .ar-wide{aspect-ratio:16/10}.ar-thumb{aspect-ratio:16/9.6}
+  .cell-note{display:flex;flex-direction:column;justify-content:center;gap:10px;
+    padding:30px;background:var(--black);color:var(--off);border-color:var(--black)}
+  .cell-note h3{font-size:24px;font-weight:900}
+  .cell-note h3 .hl{color:#ff3355}
+  .cell-note p{margin:0;color:#d8cbbd}
+
+  .sub-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;margin:64px 0 26px}
+  .sub-head h3{font-size:clamp(22px,2.4vw,29px);font-weight:900}
+  .sub-head p{margin:0;color:var(--muted);font-size:16.5px}
+  .ed-grid{display:grid;gap:28px}
+  .ed-2{grid-template-columns:1fr 1fr}
+  .ed-3{grid-template-columns:repeat(3,1fr)}
+  .ed-4{grid-template-columns:repeat(4,1fr)}
+  figure.piece{margin:0}
+  .piece .ph{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+    background:var(--card)}
+  .piece button.zoom{all:unset;display:block;width:100%;cursor:zoom-in}
+  .piece button.zoom:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:20px}
+  .piece img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+  .piece:hover img{transform:scale(1.035)}
+  .piece figcaption{padding:14px 4px 0}
+  .piece figcaption b{display:block;font-size:17.5px}
+  .piece figcaption span{color:var(--muted);font-size:15.5px}
+  .ar-sq{aspect-ratio:1/1}.ar-port{aspect-ratio:4/5}
+
+  /* carousel viewer */
+  .car-shell{background:var(--black);border-radius:26px;padding:30px;color:var(--off);
+    display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+  .car-shell h3{font-size:clamp(22px,2.4vw,29px);font-weight:900}
+  .car-shell p{color:#d8cbbd;margin:12px 0 0}
+  .car-tabs{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+  .car-tabs button{min-height:40px;padding:8px 17px;border-radius:999px;cursor:pointer;
+    border:1.5px solid #5a4f47;background:transparent;color:var(--off);
+    font-family:inherit;font-weight:700;font-size:15px;transition:all .25s ease}
+  .car-tabs button:hover{border-color:var(--off)}
+  .car-tabs button[aria-current="true"]{background:var(--red);border-color:var(--red);color:#fff}
+  .car-nav{display:flex;align-items:center;gap:14px;margin-top:22px}
+  .car-nav button{width:48px;height:48px;border-radius:50%;cursor:pointer;flex:none;
+    border:1.5px solid #5a4f47;background:transparent;color:var(--off);font-size:20px;
+    display:grid;place-items:center;transition:all .25s ease}
+  .car-nav button:hover{background:var(--off);color:var(--black)}
+  .car-count{font-family:"Rubik",sans-serif;font-weight:700;color:#c9bcab;direction:ltr}
+  .car-view{position:relative}
+  .car-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;
+    scrollbar-width:none;border-radius:20px;direction:ltr}
+  .car-track::-webkit-scrollbar{display:none}
+  .car-slide{flex:0 0 100%;scroll-snap-align:center;border-radius:20px;overflow:hidden;
+    box-shadow:0 24px 48px rgba(0,0,0,.5)}
+  .car-slide img{width:100%;aspect-ratio:1/1;object-fit:cover}
+  .car-hint{color:#a99a89;font-size:14px;margin-top:12px;text-align:center}
+
+  .dark-sec{background:var(--black);color:var(--off)}
+  .dark-sec .sec-head p{color:#c9bcab}
+  .dark-sec .sec-head .tag{color:#ff5c74;border-color:#ff5c74}
+  .dark-sec .cell{border-color:#2c2624;background:#1a1614}
+  .dark-sec .piece .ph{border-color:#2c2624;background:#1a1614}
+  .dark-sec .piece figcaption span{color:#bcae9f}
+  .dark-sec .sub-head p{color:#bcae9f}
+
+  /* ---------- brand sections: each client in its own spirit ---------- */
+  .brand{position:relative;overflow:hidden}
+  .brand>.wrap{position:relative;z-index:1}
+  .brand::before{content:"";position:absolute;top:0;inset-inline:0;height:6px;z-index:2}
+
+  /* Freelance X — deep violet, electric purple, cyan ribbon chips */
+  .brand-fx{background-color:#f2edff;--fx:#6d28d9;--fx-bright:#7c3aed;--fx-line:rgba(109,40,217,.28);
+    background-image:linear-gradient(rgba(109,40,217,.07) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(109,40,217,.07) 1px,transparent 1px);
+    background-size:46px 46px}
+  .brand-fx::before{background:linear-gradient(90deg,#2a0a5e,#7c3aed 55%,#38e1ff)}
+  .brand-fx::after{content:"";position:absolute;width:560px;height:560px;border-radius:50%;
+    top:-270px;inset-inline-start:-170px;pointer-events:none;
+    background:radial-gradient(circle,rgba(124,58,237,.30),transparent 65%)}
+  .brand-fx .sec-head .tag{background:var(--fx-bright);border-color:var(--fx-bright);color:#fff;
+    border-radius:0;padding-inline:22px;clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%)}
+  .brand-fx .sec-head h2 .brand-name{color:var(--fx);box-shadow:inset 0 -.32em 0 rgba(56,225,255,.45)}
+  .brand-fx .sub-head h3::before{content:"";display:inline-block;width:24px;height:12px;
+    margin-inline-end:12px;background:var(--fx-bright);vertical-align:middle;
+    clip-path:polygon(5px 0,100% 0,calc(100% - 5px) 100%,0 100%)}
+  .brand-fx .cell{border-color:var(--fx-line);box-shadow:0 18px 40px rgba(76,29,149,.16)}
+  .brand-fx .cell:hover{box-shadow:0 28px 56px rgba(76,29,149,.27)}
+  .brand-fx .cell .cap{background:linear-gradient(transparent,rgba(26,5,64,.86))}
+  .brand-fx .cell-note{background:linear-gradient(140deg,#2a0a5e,#4c1d95 70%,#5b21b6);border-color:#2a0a5e}
+  .brand-fx .cell-note h3 .hl{color:#38e1ff}
+  .brand-fx .piece .ph{border-color:var(--fx-line);box-shadow:0 18px 40px rgba(76,29,149,.16)}
+  .brand-fx .piece figcaption b{color:var(--fx)}
+  .brand-fx .car-shell{background:linear-gradient(145deg,#1d0640,#2c0a5e 60%,#3b1178)}
+  .brand-fx .car-tabs button,.brand-fx .car-nav button{border-color:rgba(183,154,255,.45)}
+  .brand-fx .car-tabs button[aria-current="true"]{background:#7c3aed;border-color:#7c3aed}
+  .brand-fx .car-nav button:hover{background:#38e1ff;border-color:#38e1ff;color:#062a33}
+  .brand-fx .cell button.zoom:focus-visible,.brand-fx .piece button.zoom:focus-visible{outline-color:var(--fx-bright)}
+
+  /* DSX — pure black, lime, sharp corners, ghost type */
+  .brand-dsx{background:#060606;--lime:#a6e813}
+  .brand-dsx::before{background:var(--lime);height:5px}
+  .brand-dsx::after{content:"";position:absolute;width:660px;height:660px;border-radius:50%;
+    bottom:-340px;inset-inline-start:-230px;pointer-events:none;
+    background:radial-gradient(circle,rgba(166,232,19,.22),transparent 62%)}
+  .brand-dsx>.wrap::before{content:"DSX";position:absolute;top:-100px;inset-inline-end:-24px;
+    z-index:-1;direction:ltr;pointer-events:none;font-family:"Rubik",sans-serif;font-weight:900;
+    font-size:clamp(170px,24vw,320px);line-height:1;color:transparent;
+    -webkit-text-stroke:2px rgba(166,232,19,.14)}
+  .brand-dsx .sec-head .tag{background:var(--lime);border-color:var(--lime);color:#101a02;border-radius:4px}
+  .brand-dsx .sec-head h2 .brand-name{color:var(--lime)}
+  .brand-dsx .sub-head h3::before{content:"";display:inline-block;width:13px;height:13px;
+    margin-inline-end:12px;background:var(--lime);vertical-align:middle}
+  .brand-dsx .cell{border-color:rgba(166,232,19,.28);border-radius:8px;background:#0d0f0a}
+  .brand-dsx .cell:hover{box-shadow:0 24px 50px rgba(166,232,19,.16)}
+  .brand-dsx .cell .cap{color:var(--lime);background:linear-gradient(transparent,rgba(0,0,0,.88))}
+  .brand-dsx .piece .ph{border-color:rgba(166,232,19,.28);border-radius:8px;background:#0d0f0a}
+  .brand-dsx .piece figcaption b{color:#fff}
+  .brand-dsx .cell button.zoom:focus-visible,.brand-dsx .piece button.zoom:focus-visible{outline-color:var(--lime)}
+
+  /* Sign language + Masanad — royal blue & gold, maroon & gold */
+  .brand-sign{background-color:#eaf0ff;--sign-blue:#1e3fae;--sign-maroon:#7a1220;--sign-gold:#f5a800;
+    background-image:repeating-linear-gradient(-45deg,rgba(30,63,174,.05) 0 14px,transparent 14px 30px)}
+  .brand-sign::before{background:linear-gradient(90deg,#1e3fae 0 45%,#f5a800 45% 62%,#7a1220 62% 100%)}
+  .brand-sign .sec-head .tag{background:var(--sign-gold);border-color:var(--sign-gold);color:#3d2700}
+  .brand-sign .sec-head h2 .name-blue{color:var(--sign-blue);box-shadow:inset 0 -.3em 0 rgba(245,168,0,.55)}
+  .brand-sign .sec-head h2 .name-maroon{color:var(--sign-maroon);box-shadow:inset 0 -.3em 0 rgba(245,168,0,.55)}
+  .brand-sign .piece .ph{border-width:2px}
+  .brand-sign .tint-blue .ph{border-color:#1e3fae;box-shadow:12px 12px 0 rgba(245,168,0,.55)}
+  .brand-sign .tint-maroon .ph{border-color:#7a1220;box-shadow:12px 12px 0 rgba(122,18,32,.28)}
+  .brand-sign .tint-blue figcaption b{color:var(--sign-blue)}
+  .brand-sign .tint-maroon figcaption b{color:var(--sign-maroon)}
+  .brand-sign .piece button.zoom:focus-visible{outline-color:var(--sign-blue)}
+
+  @media (prefers-color-scheme: dark){
+    .brand-fx{background-color:#17102b;--fx:#b79aff;--fx-line:rgba(167,139,250,.38)}
+    .brand-sign{background-color:#0e1734;--sign-blue:#8fb0ff;--sign-maroon:#ff9aa8}
+    .brand-sign .tint-blue .ph{box-shadow:12px 12px 0 rgba(245,168,0,.4)}
+    .brand-sign .tint-maroon .ph{box-shadow:12px 12px 0 rgba(255,154,168,.3)}
+  }
+
+  .sys{border-top:2px solid var(--ink)}
+  .sys-row{display:grid;grid-template-columns:86px 1fr 1.2fr;gap:26px;align-items:baseline;
+    padding:26px 6px;border-bottom:1px solid var(--line);transition:background .3s ease}
+  .sys-row:hover{background:var(--card)}
+  .sys-row .n{font-family:"Rubik",sans-serif;font-size:30px;font-weight:900;color:var(--red)}
+  .sys-row h3{font-size:21px;font-weight:800}
+  .sys-row p{margin:0;color:var(--muted)}
+
+  .trial{background:var(--red);color:#fff;position:relative;overflow:hidden}
+  .trial::before{content:"";position:absolute;inset:-160px auto auto -160px;width:420px;height:420px;
+    border-radius:50%;border:2px dashed rgba(255,255,255,.35);pointer-events:none}
+  .trial-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .trial h2{font-size:clamp(29px,3.6vw,44px);font-weight:900;text-wrap:balance}
+  .trial p{color:#ffd9df;font-size:18.5px;margin:16px 0 0;max-width:34em}
+  .price-card{background:var(--off);color:var(--black);border-radius:24px;padding:34px;
+    box-shadow:0 30px 60px rgba(0,0,0,.3);text-align:center;transform:rotate(-1.2deg);
+    transition:transform .4s var(--ease)}
+  .price-card:hover{transform:rotate(0) translateY(-4px)}
+  .price-card .what{font-weight:800;color:var(--red);font-size:16px}
+  .price-card .amount{font-family:"Rubik","IBM Plex Sans Arabic",sans-serif;font-size:64px;
+    font-weight:900;line-height:1.15}
+  .price-card .amount small{font-size:24px;font-weight:800}
+  .price-card p{color:#5f564e;font-size:16px;margin:6px 0 22px}
+  .price-card .btn-whatsapp{width:100%}
+  .price-card .wa-under{color:#5f564e}
+
+  footer{background:var(--black);color:#c9bcab;padding:44px 0 calc(44px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .foot{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+  .foot b{color:var(--off);font-size:19px}
+  .foot a{color:var(--off);font-weight:700;text-decoration:none;border-bottom:2px solid var(--red);
+    padding:6px 0;display:inline-block}
+  .foot a:hover{color:#ff5c74}
+
+  .lb{position:fixed;inset:0;z-index:60;background:rgba(10,7,7,.93);display:none;
+    align-items:center;justify-content:center;padding:22px}
+  .lb.open{display:flex}
+  .lb figure{margin:0;max-width:min(920px,100%);text-align:center}
+  .lb img{max-width:100%;max-height:78vh;margin-inline:auto;border-radius:16px;
+    box-shadow:0 30px 70px rgba(0,0,0,.6)}
+  .lb figcaption{color:#e8ded2;margin-top:16px;font-weight:700}
+  .lb .x{position:absolute;top:16px;inset-inline-end:16px;width:48px;height:48px;border-radius:50%;
+    border:1.5px solid #5a4f47;background:transparent;color:#fff;font-size:21px;cursor:pointer}
+  .lb .x:hover{background:#fff;color:#000}
+
+  @media (max-width:900px){
+    section{padding:60px 0}
+    .hero-inner{grid-template-columns:1fr;gap:48px;padding:52px 0 64px}
+    .stage{max-width:560px;margin-inline:auto}
+    .pains{grid-template-columns:1fr}
+    .pain{border-inline-start:0;padding:24px 0 4px;border-bottom:1px solid var(--line)}
+    .pain:last-child{border-bottom:0}
+    .span7,.span5,.span8{grid-column:span 12}
+    .span4,.span6{grid-column:span 6}
+    .span3{grid-column:span 6}
+    .ed-2,.ed-3{grid-template-columns:1fr 1fr}
+    .ed-4{grid-template-columns:1fr 1fr}
+    .car-shell{grid-template-columns:1fr;padding:24px;gap:26px}
+    .sys-row{grid-template-columns:56px 1fr;gap:8px 18px}
+    .sys-row p{grid-column:2}
+    .trial-inner{grid-template-columns:1fr;gap:36px}
+  }
+  @media (max-width:560px){
+    body{font-size:16px}
+    .wrap{width:calc(100% - 32px)}
+    .ed-2,.ed-3{grid-template-columns:1fr}
+    .span4,.span6{grid-column:span 12}
+    .bento .span3{grid-column:span 6}
+    .sticker{font-size:13px;padding:7px 12px}
+    .hero figcaption{text-align:start}
+    .price-card{padding:26px 20px}
+    .price-card .amount{font-size:54px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .stage{transform:none}
+    .stage .glare{display:none}
+    .js-reveal .reveal,.js-reveal .bento .cell{opacity:1;transform:none;transition:none}
+    *{transition-duration:.01ms !important}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <p class="name">عبد الرحمن زكي — مصمم سوشيال ميديا</p>
+      <h1>تصميمات كورسات <span class="hl">بتتباع</span> قبل ما الطالب يقرأ التفاصيل</h1>
+      <p class="lead">أغلفة كورسات، إعلانات دفعات، عدّادات إطلاق وعروض موسمية بنظام بصري ثابت — عشان الطالب يعرف منصتك من أول نظرة، في كل راوند وكل موسم.</p>
+      <div class="stats">
+        <div class="stat"><b><span data-count="200">200</span>+</b><span>تصميم سوشيال ميديا</span></div>
+        <div class="stat"><b><span data-count="4">4</span></b><span>سنين خبرة من أواخر 2022</span></div>
+        <div class="stat"><b><span data-count="5">5</span></b><span>هويات بصرية تقريبًا</span></div>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-whatsapp" href="https://wa.me/201282346171?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88%20%D8%A7%D9%84%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%A8%D8%AF%D8%A3%20%D8%A8%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%20%D8%A8%D9%80250%20%D8%AC%D9%86%D9%8A%D9%87%20%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%D8%A9%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D8%AC%D8%A7%D9%8A." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.64-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+          ابدأ بتصميم تجريبي بـ250 جنيه
+        </a>
+        <a class="btn btn-ghost" href="#work">شوف الشغل الأول</a>
+      </div>
+      <p class="wa-under">واتساب: <span class="wa-num">01282346171</span></p>
+    </div>
+
+    <figure class="hero-stage">
+      <div class="stage" id="stage">
+        <button class="hcard hcard-main" type="button" data-lb="" data-lbimg="0" data-cap="Freelance X — غلاف كورس فيجما" aria-label="تكبير غلاف كورس فيجما">
+          <span class="frame" style="height:100%"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="0" alt="غلاف كورس فيجما من Freelance X: مدرب وعنوان عربي ضخم" /></span>
+        </button>
+        <button class="hcard hcard-dsx" type="button" data-lb="" data-lbimg="1" data-cap="DSX University — عدّاد إطلاق: باقي 3 أيام" aria-label="تكبير عدّاد DSX">
+          <span class="frame" style="height:100%"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="1" alt="تصميم عدّاد تنازلي لإطلاق دفعة DSX: باقي 3 أيام" /></span>
+        </button>
+        <button class="hcard hcard-wf" type="button" data-lb="" data-lbimg="2" data-cap="Freelance X — عرض الجمعة البيضاء 2025" aria-label="تكبير إعلان الجمعة البيضاء">
+          <span class="frame" style="height:100%"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="2" alt="إعلان عرض الجمعة البيضاء لمنصة Freelance X بسعر صريح" /></span>
+        </button>
+        <span class="glare" aria-hidden="true"></span>
+        <span class="sticker sticker-off">أغلفة كورسات</span>
+        <span class="sticker sticker-red">إطلاق دفعة وعروض موسمية</span>
+      </div>
+      <figcaption>قطع حقيقية من شغل عملاء: Freelance X وDSX University — حرّك المؤشر فوقها واضغط أي قطعة للتكبير</figcaption>
+    </figure>
+  </div>
+  <div class="stripes" aria-hidden="true"></div>
+</header>
+
+<!-- ================= PROBLEM ================= -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag">المشكلة</span>
+      <h2>كل راوند شكله مختلف، فالطالب ما بيتعرفش عليك</h2>
+      <p>منصات الكورسات بتعيش على التكرار: دفعة جديدة، عرض موسمي، كورس بينزل. لو كل إعلان شكله من عالم تاني، كل مرة بتبدأ من الصفر في عين الطالب.</p>
+    </div>
+    <div class="pains reveal">
+      <div class="pain">
+        <b class="num">01</b>
+        <h3>إعلان الدفعة بيضيع في الزحمة</h3>
+        <p>الموعد والسعر وزر الاشتراك لازم يتقروا في ثانية واحدة من الموبايل، مش بعد ما الطالب يكبّر الصورة.</p>
+      </div>
+      <div class="pain">
+        <b class="num">02</b>
+        <h3>كل كورس جديد بيبدأ من الصفر</h3>
+        <p>غلاف كل كورس لو اتصمم من أول وجديد، المكتبة شكلها مفكك والطالب ما بيحسش إنه داخل منصة واحدة.</p>
+      </div>
+      <div class="pain">
+        <b class="num">03</b>
+        <h3>العرض الموسمي من غير سعر واضح</h3>
+        <p>«خصم كبير» ما بيبيعش. السعر الصريح وعدد الكورسات ومدة العرض هم اللي بيخلوا الطالب يضغط اشترك الآن.</p>
+      </div>
+    </div>
+    <div class="client-line reveal">
+      <span class="dot"></span><span>اللي جاي شغل حقيقي لثلاثة عملاء في مجال الكورسات:</span>
+      <span>Freelance X</span><span>·</span><span>DSX University</span><span>·</span><span>كورس لغة الإشارة وندوات مساند</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FREELANCE X ================= -->
+<section class="brand brand-fx">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag">عميل حقيقي — منصة كورسات</span>
+      <h2><span class="brand-name">Freelance X</span>: منظومة محتوى منصة كاملة</h2>
+      <p>مش قطع متفرقة: أغلفة كورسات بهوية واحدة، إعلانات مدربين بقالب قابل للتكرار، كاروسيل بيبيع باقة، وعروض موسمية بسعر صريح. دوري هنا تصميمات السوشيال والأغلفة والإعلانات.</p>
+    </div>
+
+    <div class="sub-head reveal">
+      <h3>أغلفة الكورسات</h3>
+      <p>ستة أغلفة 16:9 بهوية بنفسجي وسماوي موحدة وتيبوجرافي عربي ضخم — كل كورس جديد يدخل المكتبة بنفس الشكل.</p>
+    </div>
+    <div class="bento reveal">
+      <div class="cell span7 ar-wide">
+        <button class="zoom" type="button" data-lb="" data-lbimg="0" data-cap="Freelance X — غلاف كورس فيجما"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="0" alt="غلاف كورس فيجما: مدرب وأيقونات UX/UI وعنوان ضخم" loading="lazy" /></button>
+        <div class="cap">كورس فيجما<small>المدرب حاضر والعنوان بيقول النتيجة: صمم واجهة تطبيق كامل بنفسك</small></div>
+      </div>
+      <div class="cell span5 ar-wide">
+        <button class="zoom" type="button" data-lb="" data-lbimg="3" data-cap="Freelance X — غلاف كورس كتابة المحتوى"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="3" alt="غلاف كورس كتابة المحتوى: آلة كاتبة وورق طاير" loading="lazy" /></button>
+        <div class="cap">كتابة المحتوى<small>فكرة بصرية بتكسر رتابة أغلفة المدربين</small></div>
+      </div>
+      <div class="cell span4 ar-thumb">
+        <button class="zoom" type="button" data-lb="" data-lbimg="4" data-cap="Freelance X — غلاف كورس فوتوشوب من الصفر"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="4" alt="غلاف كورس فوتوشوب من الصفر" loading="lazy" /></button>
+        <div class="cap">فوتوشوب من الصفر</div>
+      </div>
+      <div class="cell span4 ar-thumb">
+        <button class="zoom" type="button" data-lb="" data-lbimg="5" data-cap="Freelance X — غلاف كورس خمسات"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="5" alt="غلاف كورس العمل على خمسات" loading="lazy" /></button>
+        <div class="cap">خمسات</div>
+      </div>
+      <div class="cell span4 ar-thumb">
+        <button class="zoom" type="button" data-lb="" data-lbimg="6" data-cap="Freelance X — غلاف كورس العمل الحر على Freelancer.com"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="6" alt="غلاف كورس العمل الحر على موقع Freelancer" loading="lazy" /></button>
+        <div class="cap">العمل الحر على Freelancer.com</div>
+      </div>
+      <div class="cell span7 ar-thumb">
+        <button class="zoom" type="button" data-lb="" data-lbimg="7" data-cap="Freelance X — غلاف كورس الاستقلال المالي في العصر الرقمي"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="7" alt="غلاف كورس الاستقلال المالي في العصر الرقمي" loading="lazy" /></button>
+        <div class="cap">الاستقلال المالي في العصر الرقمي</div>
+      </div>
+      <div class="cell span5 cell-note">
+        <h3>قالب واحد، <span class="hl">مكتبة كاملة</span></h3>
+        <p>نفس الهوية ونفس وزن العنوان ونفس شريط الوعد تحت كل غلاف. الكورس السابع والعاشر والعشرين هيبانوا جزء من نفس المنصة من غير ما نعيد اختراع الشكل كل مرة.</p>
+      </div>
+    </div>
+
+    <div class="sub-head reveal">
+      <h3>إعلانات المدربين والكورسات</h3>
+      <p>نفس قالب الإعلان بيشتغل على مدربين وكورسات مختلفة — وده إثبات إن النظام بيكمل، مش قطعة واحدة حلوة.</p>
+    </div>
+    <div class="ed-grid ed-2 reveal">
+      <figure class="piece">
+        <div class="ph ar-sq"><button class="zoom" type="button" data-lb="" data-lbimg="8" data-cap="Freelance X — إعلان كورس المونتاج، عمرو عطالله"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="8" alt="إعلان كورس المونتاج مع المدرب عمرو عطالله وزر اشترك الآن" loading="lazy" /></button></div>
+        <figcaption><b>كورس المونتاج — عمرو عطالله</b><span>عنوان متدرج الألوان وزر «اشترك الآن» واضح من أول نظرة.</span></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="ph ar-sq"><button class="zoom" type="button" data-lb="" data-lbimg="9" data-cap="Freelance X — إعلان كورس العمل الحر، وائل السلوقي"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="9" alt="إعلان كورس العمل الحر مع المدرب وائل السلوقي" loading="lazy" /></button></div>
+        <figcaption><b>كورس العمل الحر — وائل السلوقي</b><span>نفس القالب على مدرب وكورس تانيين، بنفس قوة الحضور.</span></figcaption>
+      </figure>
+    </div>
+    <div class="ed-grid ed-3 reveal" style="margin-top:28px">
+      <figure class="piece">
+        <div class="ph ar-port"><button class="zoom" type="button" data-lb="" data-lbimg="10" data-cap="Freelance X — إعلان كورس ووردبريس"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="10" alt="إعلان كورس ووردبريس" loading="lazy" /></button></div>
+        <figcaption><b>كورس ووردبريس</b><span>إعلان كورس تقني بهوية المنصة نفسها.</span></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="ph ar-sq"><button class="zoom" type="button" data-lb="" data-lbimg="11" data-cap="Freelance X — بطاقة تعريف المدرب عمرو عطالله"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="11" alt="بطاقة تعريف بالمدرب عمرو عطالله بنقاط قوة مرقمة" loading="lazy" /></button></div>
+        <figcaption><b>بطاقة تعريف مدرب</b><span>نقاط قوة مرقمة بتتبني بيها ثقة الطالب قبل الشراء.</span></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="ph ar-sq"><button class="zoom" type="button" data-lb="" data-lbimg="12" data-cap="Freelance X — تجربة الخريجين"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="12" alt="تصميم تجربة الخريجين: ريفيو طالب بنجوم" loading="lazy" /></button></div>
+        <figcaption><b>تجربة الخريجين</b><span>ريفيو طالب بنجوم — الإثبات الاجتماعي اللي بيشتغل بين الدفعات.</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="sub-head reveal">
+      <h3>كاروسيل بيبيع باقة مدى الحياة</h3>
+      <p>قصة بيع كاملة في خمس سلايدات: هوك، دفع مرة واحدة، ليه الباقة استثمار، وختام بعرض.</p>
+    </div>
+    <div class="car-shell reveal">
+      <div>
+        <h3>قلّب الكاروسيل زي ما الطالب بيقلّبه</h3>
+        <p>كل سلايد بيجاوب على اعتراض: السعر، الوقت، والقيمة على المدى الطويل — بهوية سودا وبنفسجي ثابتة ولوجو المنصة في كل سلايد.</p>
+        <div class="car-tabs" id="carTabs" role="tablist" aria-label="سلايدات الكاروسيل">
+          <button type="button" data-slide="0" aria-current="true">الهوك</button>
+          <button type="button" data-slide="1" aria-current="false">دفع مرة واحدة</button>
+          <button type="button" data-slide="2" aria-current="false">ليه استثمار؟</button>
+          <button type="button" data-slide="3" aria-current="false">الوقت</button>
+          <button type="button" data-slide="4" aria-current="false">العرض</button>
+        </div>
+        <div class="car-nav">
+          <button type="button" id="carPrev" aria-label="السلايد السابق">→</button>
+          <span class="car-count" id="carCount">1 / 5</span>
+          <button type="button" id="carNext" aria-label="السلايد التالي">←</button>
+        </div>
+      </div>
+      <div class="car-view">
+        <div class="car-track" id="carTrack" tabindex="0" aria-label="كاروسيل باقة مدى الحياة، خمس سلايدات">
+          <div class="car-slide"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="13" alt="سلايد 1 من كاروسيل باقة مدى الحياة: الهوك" loading="lazy" /></div>
+          <div class="car-slide"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="14" alt="سلايد 2: دفع مرة واحدة" loading="lazy" /></div>
+          <div class="car-slide"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="15" alt="سلايد 3: ليه الباقة استثمار" loading="lazy" /></div>
+          <div class="car-slide"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="16" alt="سلايد 4: الوقت مش دايمًا في صالحك" loading="lazy" /></div>
+          <div class="car-slide"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="17" alt="سلايد 5: ختام الكاروسيل بالعرض" loading="lazy" /></div>
+        </div>
+        <p class="car-hint">اسحب أو استخدم الأسهم والتبويبات للتقليب</p>
+      </div>
+    </div>
+
+    <div class="sub-head reveal">
+      <h3>عروض الجمعة البيضاء 2025</h3>
+      <p>عرض موسمي بسعر صريح وعدد كورسات وCTA واضح — أقرب محتوى لقلب أي منصة لأنه بيبيع اشتراك.</p>
+    </div>
+    <div class="ed-grid ed-3 reveal">
+      <figure class="piece">
+        <div class="ph ar-port"><button class="zoom" type="button" data-lb="" data-lbimg="2" data-cap="Freelance X — الجمعة البيضاء 2025: أكتر من 14 كورس بـ50 دولار مدى الحياة"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="2" alt="إعلان الجمعة البيضاء: أكتر من 14 كورس بـ50 دولار مدى الحياة" loading="lazy" /></button></div>
+        <figcaption><b>السعر في وش الطالب</b><span>«أكتر من 14 كورس بـ50 دولار مدى الحياة» — مفيش حاجة تتخمن.</span></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="ph ar-port"><button class="zoom" type="button" data-lb="" data-lbimg="18" data-cap="Freelance X — الجمعة البيضاء 2025، نسخة تانية"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="18" alt="نسخة تانية من إعلان الجمعة البيضاء 2025" loading="lazy" /></button></div>
+        <figcaption><b>نسخ متعددة لنفس العرض</b><span>نفس الرسالة بزوايا مختلفة عشان الإعلان ما يتحرقش بسرعة.</span></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="ph ar-port"><button class="zoom" type="button" data-lb="" data-lbimg="19" data-cap="Freelance X — الجمعة البيضاء 2025، قصة نجاح طالب"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="19" alt="إعلان الجمعة البيضاء مع قصة نجاح طالب وزر اشترك الآن" loading="lazy" /></button></div>
+        <figcaption><b>قصة نجاح + اشترك الآن</b><span>إثبات اجتماعي وCTA في نفس القطعة.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DSX ================= -->
+<section class="dark-sec brand brand-dsx">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag">عميل حقيقي — إطلاق دفعات</span>
+      <h2><span class="brand-name">DSX University</span>: عدّاد إطلاق بيقول «الدفعة بدأت» في ثانية</h2>
+      <p>سلسلة عدّاد تنازلي بهوية سودا وليموني صارمة: رقم عملاق وتيبوجرافي عربي جريء. القالب الواحد بيخدم كل إطلاق، وده بالظبط اللي أي منصة بتحتاجه كل راوند.</p>
+    </div>
+    <div class="bento reveal">
+      <div class="cell span3 ar-sq">
+        <button class="zoom" type="button" data-lb="" data-lbimg="20" data-cap="DSX University — باقي 7 أيام"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="20" alt="عدّاد إطلاق DSX: باقي 7 أيام" loading="lazy" /></button>
+        <div class="cap">باقي 7 أيام</div>
+      </div>
+      <div class="cell span3 ar-sq">
+        <button class="zoom" type="button" data-lb="" data-lbimg="21" data-cap="DSX University — باقي 5 أيام"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="21" alt="عدّاد إطلاق DSX: باقي 5 أيام" loading="lazy" /></button>
+        <div class="cap">باقي 5 أيام</div>
+      </div>
+      <div class="cell span3 ar-sq">
+        <button class="zoom" type="button" data-lb="" data-lbimg="1" data-cap="DSX University — باقي 3 أيام"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="1" alt="عدّاد إطلاق DSX: باقي 3 أيام" loading="lazy" /></button>
+        <div class="cap">باقي 3 أيام</div>
+      </div>
+      <div class="cell span3 ar-sq">
+        <button class="zoom" type="button" data-lb="" data-lbimg="22" data-cap="DSX University — باقي 24 ساعة"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="22" alt="عدّاد إطلاق DSX: باقي 24 ساعة" loading="lazy" /></button>
+        <div class="cap">باقي 24 ساعة</div>
+      </div>
+    </div>
+    <div class="sub-head reveal">
+      <h3>ومحتوى المميزات بنفس الهوية</h3>
+      <p>معلومات مزدحمة من غير ما الشكل يقع — ترقيم واضح وتسلسل قراءة مريح.</p>
+    </div>
+    <div class="ed-grid ed-2 reveal">
+      <figure class="piece">
+        <div class="ph ar-sq"><button class="zoom" type="button" data-lb="" data-lbimg="23" data-cap="DSX University — مميزات الكورس"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="23" alt="تصميم مميزات كورس DSX: ثماني نقاط مرقمة" loading="lazy" /></button></div>
+        <figcaption><b>8 مميزات مرقمة</b><span>كورس دروبشيبنج عربي مجاني، مميزاته متقسمة ومقروءة بسرعة.</span></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="ph ar-sq"><button class="zoom" type="button" data-lb="" data-lbimg="24" data-cap="DSX University — مميزات الموقع"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="24" alt="تصميم مميزات موقع DSX مع موك أب لابتوب" loading="lazy" /></button></div>
+        <figcaption><b>كورس ومجتمع وخدمات</b><span>ثلاثة أعمدة بتلخص المنصة كلها في قطعة واحدة.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SIGN LANGUAGE ================= -->
+<section class="brand brand-sign">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag">عميل حقيقي — تعليم متخصص</span>
+      <h2>كورس <span class="name-blue">لغة الإشارة</span> وندوات <span class="name-maroon">مساند</span></h2>
+      <p>شغل تعليمي بعيد عن كورسات الفريلانسنج المعتادة: إعلان كورس بمدربين وزر حجز، وندوات أونلاين بموعد وساعة ومنصة واضحة — لأن في التعليم المتخصص، وضوح الموعد والتسجيل هو نص الإعلان.</p>
+    </div>
+    <div class="ed-grid ed-3 reveal">
+      <figure class="piece tint-blue">
+        <div class="ph ar-sq"><button class="zoom" type="button" data-lb="" data-lbimg="25" data-cap="كورس متكامل في لغة الإشارة — جمعية الصم للتنمية بالشرقية"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="25" alt="إعلان كورس متكامل في لغة الإشارة مع زر احجز الآن" loading="lazy" /></button></div>
+        <figcaption><b>كورس لغة الإشارة المتكامل</b><span>من الكلمات وحتى الترجمة الفورية، بزر «احجز الآن» وبيانات تواصل واضحة.</span></figcaption>
+      </figure>
+      <figure class="piece tint-maroon">
+        <div class="ph ar-port"><button class="zoom" type="button" data-lb="" data-lbimg="26" data-cap="مبادرة مساند — ندوة أونلاين عبر Zoom"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="26" alt="تصميم ندوة مبادرة مساند بموعد وساعة ومنصة Zoom" loading="lazy" /></button></div>
+        <figcaption><b>ندوات مبادرة مساند</b><span>المتحدثون والموعد واليوم والساعة في تكوين واحد مقروء.</span></figcaption>
+      </figure>
+      <figure class="piece tint-maroon">
+        <div class="ph ar-sq"><button class="zoom" type="button" data-lb="" data-lbimg="27" data-cap="مبادرة مساند — مناقشة أونلاين"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-img="27" alt="تصميم مناقشة أونلاين لمبادرة مساند" loading="lazy" /></button></div>
+        <figcaption><b>نظام ندوات متكرر</b><span>نفس هيكل التكوين كل مرة، فالجمهور يعرف الندوة من شكلها.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SYSTEM ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag">النظام الشهري</span>
+      <h2>إزاي الشغل ده يتطبق على دفعاتك ومواسمك؟</h2>
+      <p>نفس القطع اللي شفتها فوق هي بالظبط محتوى أي منصة كورسات كل شهر — بنفس الهوية، من غير إعادة اختراع.</p>
+    </div>
+    <div class="sys reveal">
+      <div class="sys-row"><span class="n">01</span><h3>إعلان الدفعة الجديدة</h3><p>موعد البداية والسعر وزر الاشتراك في قطعة واحدة تتقري من الموبايل في ثانية.</p></div>
+      <div class="sys-row"><span class="n">02</span><h3>عدّاد إطلاق</h3><p>سلسلة «باقي كذا يوم» بنفس القالب كل راوند، زي عدّاد DSX بالظبط.</p></div>
+      <div class="sys-row"><span class="n">03</span><h3>غلاف كل كورس جديد</h3><p>غلاف 16:9 يدخل المكتبة بنفس الهوية، فالمنصة تبان واحدة مهما كبرت.</p></div>
+      <div class="sys-row"><span class="n">04</span><h3>كاروسيل بيبيع</h3><p>قصة بيع في سلايدات بتجاوب على اعتراضات الطالب قبل ما يسأل.</p></div>
+      <div class="sys-row"><span class="n">05</span><h3>عرض موسمي بسعر صريح</h3><p>جمعة بيضاء أو بداية سنة: السعر وعدد الكورسات ومدة العرض في وش الطالب.</p></div>
+      <div class="sys-row"><span class="n">06</span><h3>ريفيوهات وبطاقات مدربين</h3><p>إثبات اجتماعي بيشتغل بين الدفعات وبيبني ثقة قبل الشراء.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRIAL ================= -->
+<section class="trial">
+  <div class="wrap trial-inner">
+    <div class="reveal">
+      <h2>جرّبني على إعلان الدفعة أو العرض الجاي</h2>
+      <p>مش لازم تلتزم بحاجة كبيرة من أول مرة. تصميم واحد مدفوع كتجربة: تبعت تفاصيل الدفعة أو العرض، وتشوف المستوى بنفسك على شغلك الحقيقي، وبعدها تقرر.</p>
+      <p>اشتغلت على أكتر من 200 تصميم سوشيال ميديا على مدار حوالي 4 سنين، والشغل اللي فوق ده لعملاء حقيقيين في مجال الكورسات نفسه.</p>
+    </div>
+    <div class="price-card reveal">
+      <div class="what">تصميم تجريبي واحد مدفوع</div>
+      <div class="amount">250 <small>جنيه</small></div>
+      <p>لإعلان دفعة، عرض موسمي، أو غلاف كورس جديد — تشوف النتيجة قبل أي التزام أكبر.</p>
+      <a class="btn btn-whatsapp" href="https://wa.me/201282346171?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88%20%D8%A7%D9%84%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%A8%D8%AF%D8%A3%20%D8%A8%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%20%D8%A8%D9%80250%20%D8%AC%D9%86%D9%8A%D9%87%20%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%D8%A9%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D8%AC%D8%A7%D9%8A." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.64-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+        كلمني واتساب ونبدأ
+      </a>
+      <p class="wa-under">واتساب: <span class="wa-num">01282346171</span></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div><b>عبد الرحمن زكي</b><br />مصمم سوشيال ميديا — القاهرة، شغل أونلاين بالكامل</div>
+    <div>واتساب: <span class="wa-num" style="color:var(--off)">01282346171</span></div>
+    <div><a href="https://www.behance.net/bodyzaki1" target="_blank" rel="noopener">باقي الشغل على Behance</a></div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="عرض مكبر للتصميم">
+  <button class="x" id="lbClose" type="button" aria-label="إغلاق">✕</button>
+  <figure>
+    <img id="lbImg" alt="" />
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* reveal on scroll */
+  if ("IntersectionObserver" in window && !reduced) {
+    document.documentElement.classList.add("js-reveal");
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.05, rootMargin: "0px 0px 120px 0px" });
+    document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+    /* safety: content must never stay hidden if the observer misfires */
+    setTimeout(function(){
+      document.querySelectorAll(".reveal:not(.in)").forEach(function(el){
+        var r = el.getBoundingClientRect();
+        if (r.top < window.innerHeight * 1.5) el.classList.add("in");
+      });
+    }, 1600);
+  }
+
+  /* animated counters */
+  var counters = document.querySelectorAll("[data-count]");
+  if (!reduced && "IntersectionObserver" in window) {
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (!e.isIntersecting) return;
+        cio.unobserve(e.target);
+        var target = parseInt(e.target.getAttribute("data-count"), 10);
+        var start = null;
+        function step(ts){
+          if (!start) start = ts;
+          var p = Math.min((ts - start) / 1100, 1);
+          e.target.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.6 });
+    counters.forEach(function(el){ cio.observe(el); });
+  }
+
+  /* hero 3D tilt — the collage leans toward the pointer, cards sit at
+     different depths; touch tilts on press only, so scrolling stays free */
+  var stage = document.getElementById("stage");
+  var heroStage = document.querySelector(".hero-stage");
+  if (stage && heroStage && !reduced) {
+    var raf = null;
+    function tilt(ev){
+      var r = stage.getBoundingClientRect();
+      var x = Math.max(-1, Math.min(1, ((ev.clientX - r.left) / r.width - 0.5) * 2));
+      var y = Math.max(-1, Math.min(1, ((ev.clientY - r.top) / r.height - 0.5) * 2));
+      if (raf) cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(function(){
+        stage.classList.remove("returning");
+        heroStage.style.setProperty("--ry", (x * 7).toFixed(2) + "deg");
+        heroStage.style.setProperty("--rx", (-y * 6).toFixed(2) + "deg");
+        heroStage.style.setProperty("--mx", ((x / 2 + 0.5) * 100).toFixed(1) + "%");
+        heroStage.style.setProperty("--my", ((y / 2 + 0.5) * 100).toFixed(1) + "%");
+      });
+    }
+    function untilt(){
+      stage.classList.add("returning");
+      heroStage.style.setProperty("--rx", "0deg");
+      heroStage.style.setProperty("--ry", "0deg");
+    }
+    stage.addEventListener("pointermove", function(ev){
+      if (ev.pointerType !== "touch") tilt(ev);
+    });
+    stage.addEventListener("pointerdown", tilt);
+    stage.addEventListener("pointerup", function(ev){
+      if (ev.pointerType === "touch") untilt();
+    });
+    stage.addEventListener("pointerleave", untilt);
+    stage.addEventListener("pointercancel", untilt);
+  }
+
+  /* carousel */
+  var track = document.getElementById("carTrack");
+  if (track) {
+    var slides = track.children.length;
+    var count = document.getElementById("carCount");
+    var tabs = document.querySelectorAll("#carTabs button");
+    var current = 0;
+    function goTo(i){
+      current = Math.max(0, Math.min(slides - 1, i));
+      track.scrollTo({ left: current * track.clientWidth, behavior: reduced ? "auto" : "smooth" });
+      sync();
+    }
+    function sync(){
+      count.textContent = (current + 1) + " / " + slides;
+      tabs.forEach(function(t, i){ t.setAttribute("aria-current", i === current ? "true" : "false"); });
+    }
+    document.getElementById("carNext").addEventListener("click", function(){ goTo(current + 1); });
+    document.getElementById("carPrev").addEventListener("click", function(){ goTo(current - 1); });
+    tabs.forEach(function(t){
+      t.addEventListener("click", function(){ goTo(parseInt(t.getAttribute("data-slide"), 10)); });
+    });
+    var scrollTimer = null;
+    track.addEventListener("scroll", function(){
+      if (scrollTimer) clearTimeout(scrollTimer);
+      scrollTimer = setTimeout(function(){
+        var i = Math.round(track.scrollLeft / track.clientWidth);
+        if (i !== current) { current = Math.max(0, Math.min(slides - 1, i)); sync(); }
+      }, 80);
+    }, { passive: true });
+    track.addEventListener("keydown", function(ev){
+      if (ev.key === "ArrowLeft") { ev.preventDefault(); goTo(current + 1); }
+      if (ev.key === "ArrowRight") { ev.preventDefault(); goTo(current - 1); }
+    });
+    sync();
+  }
+
+  /* lightbox */
+  var lb = document.getElementById("lb");
+  var lbImg = document.getElementById("lbImg");
+  var lbCap = document.getElementById("lbCap");
+  var lastFocus = null;
+  function openLb(src, cap){
+    lastFocus = document.activeElement;
+    lbImg.src = src;
+    lbImg.alt = cap || "";
+    lbCap.textContent = cap || "";
+    lb.classList.add("open");
+    document.getElementById("lbClose").focus();
+  }
+  function closeLb(){
+    lb.classList.remove("open");
+    lbImg.removeAttribute("src");
+    if (lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll("[data-lb]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      openLb(btn.getAttribute("data-lb"), btn.getAttribute("data-cap"));
+    });
+  });
+  document.getElementById("lbClose").addEventListener("click", closeLb);
+  lb.addEventListener("click", function(ev){ if (ev.target === lb) closeLb(); });
+  document.addEventListener("keydown", function(ev){
+    if (ev.key === "Escape" && lb.classList.contains("open")) closeLb();
+  });
+})();
+</script>
+<script src="img1.js"></script>
+<script src="img2.js"></script>
+<script src="img3.js"></script>
+<script src="img4.js"></script>
+<script src="img5.js"></script>
+<script src="img6.js"></script>
+<script src="img7.js"></script>
+<script src="img8.js"></script>
+<script src="img9.js"></script>
+<script>document.querySelectorAll('img[data-img]').forEach(function(im){var u=(window.__IMGS||{})[im.dataset.img];if(u)im.src=u;});document.querySelectorAll('[data-lbimg]').forEach(function(el){var u=(window.__IMGS||{})[el.dataset.lbimg];if(u)el.setAttribute('data-lb',u);});</script>
+</body>
+</html>
